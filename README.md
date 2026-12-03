@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shiro-Goichi/YTDescargas/releases/latest"><b>⬇️ Descargar la última versión</b></a>
+  <a href="https://github.com/Shiro-Goichi/ShiroMusic/releases/latest"><b>⬇️ Descargar la última versión</b></a>
   &nbsp;·&nbsp;
   <a href="https://ko-fi.com/shiro_goichi">☕ Invítame un café</a>
 </p>
@@ -31,7 +31,7 @@
 
 ## Cómo instalarla
 
-1. Entra a **[la última versión](https://github.com/Shiro-Goichi/YTDescargas/releases/latest)**.
+1. Entra a **[la última versión](https://github.com/Shiro-Goichi/ShiroMusic/releases/latest)**.
 2. Descarga el archivo que te corresponde:
    - **`ShiroMusic-…-arm64.apk`** → casi cualquier celular de 2017 en adelante. **Si no sabes cuál, es este.**
    - **`ShiroMusic-…-armv7.apk`** → solo celulares muy viejos o muy económicos en los que el otro no se instala.
